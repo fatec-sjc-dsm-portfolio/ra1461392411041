@@ -2,7 +2,7 @@
 
 Portfólio acadêmico e profissional desenvolvido para o curso de **Desenvolvimento de Software Multiplataforma (DSM)** da **FATEC São José dos Campos – Prof. Jessen Vidal**.
 
-🔗 **Acesse online:** [https://magnumgomes.github.io/portfolio-digital/](https://magnumgomes.github.io/portfolio-digital/)
+🔗 **Acesse online:** https://fatec-sjc-dsm-portfolio.github.io/ra1461392411041/
 
 ---
 
